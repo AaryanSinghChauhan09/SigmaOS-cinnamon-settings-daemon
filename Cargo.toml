@@ -6,6 +6,8 @@ license = "GPL-3.0-or-later"
 description = "Cinnamon settings daemon component for SigmaOS"
 
 [dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
 
 [lib]
 name = "sigmaos_cinnamon_settings_daemon"

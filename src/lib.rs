@@ -94,6 +94,8 @@ impl Service {
     }
 }
 
+pub mod supervisor;
+
 #[cfg(test)]
 mod tests {
     use super::*;
