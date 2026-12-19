@@ -1,6 +1,6 @@
 ---
 name: sigmaos-cinnamon-settings-daemon-maintenance
-description: Maintain SigmaOS-cinnamon-settings-daemon (system): Part of SigmaOS multi-repository architecture.
+description: "Maintain SigmaOS-cinnamon-settings-daemon (system): Part of SigmaOS multi-repository architecture."
 ---
 
 # SigmaOS-cinnamon-settings-daemon Maintenance & Parity Skill
