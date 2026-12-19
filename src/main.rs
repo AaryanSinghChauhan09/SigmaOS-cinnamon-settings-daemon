@@ -3,6 +3,8 @@
 //! Commands: start <name> <command...> | stop <name> | status <name> | list | restart <name> <command...>
 //! Records live in $XDG_RUNTIME_DIR/sigmaos-services/ (or XDG state fallback).
 
+// SPDX-License-Identifier: GPL-3.0-or-later
+#![forbid(unsafe_code)]
 use sigmaos_cinnamon_settings_daemon::supervisor;
 use std::io::Write;
 use std::process::ExitCode;
