@@ -7,7 +7,7 @@ description = "Cinnamon settings-daemon supervisor - service records, pid tracki
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-cinnamon-settings-daemon"]
 depends_on = ["SigmaOS-system"]
 
 [maturity]
