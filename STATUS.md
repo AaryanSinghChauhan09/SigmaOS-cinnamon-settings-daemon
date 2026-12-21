@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Part of SigmaOS multi-repository architecture.
+- **Description:** Cinnamon settings-daemon supervisor - service records, pid tracking, start/stop
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-cinnamon-settings-daemon` · Version `0.1.0` · Kind `configurator` · Category `System Services`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
