@@ -1,6 +1,6 @@
 # SigmaOS-cinnamon-settings-daemon
 
-- **Description:** Part of SigmaOS multi-repository architecture.
+- **Description:** Cinnamon settings-daemon supervisor - service records, pid tracking, start/stop
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 3 source file(s), ~424 non-empty LOC
 - **Tests:** `tests/` present
