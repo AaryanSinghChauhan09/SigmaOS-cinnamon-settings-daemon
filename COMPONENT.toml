@@ -4,6 +4,7 @@ tier = 2
 stability = "beta"
 language = "rust"
 description = "Cinnamon settings-daemon supervisor - service records, pid tracking, start/stop"
+license = "GPL-3.0-or-later"
 upstream = []
 
 [contract]
