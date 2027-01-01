@@ -1,0 +1,1 @@
+**SigmaOS-cinnamon-settings-daemon** · [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-cinnamon-settings-daemon) · [Issues](https://github.com/AaryanSinghChauhan09/SigmaOS-cinnamon-settings-daemon/issues) · [SigmaOS Wiki](https://github.com/AaryanSinghChauhan09/SigmaOS/wiki)
