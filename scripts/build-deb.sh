@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: Cinnamon settings-daemon supervisor - service records, pid tracking, start/stop
- Cinnamon settings-daemon supervisor - service records, pid tracking, start/stop
+ SigmaOS component: Cinnamon settings-daemon supervisor - service records, pid tracking, start/stop
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
