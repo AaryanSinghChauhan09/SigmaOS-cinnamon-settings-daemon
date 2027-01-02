@@ -2,6 +2,7 @@
 
 - [Home](Home.md)
 - [cinnamon-settings-daemon_Wiki](cinnamon-settings-daemon_Wiki.md) — SigmaOS-cinnamon-settings-daemon Component Wiki
+- [Development-Plan](Development-Plan.md) — SigmaOS-cinnamon-settings-daemon — Development Plan
 - [Regression-matrix](Regression-matrix.md) — SigmaOS-SigmaOS-cinnamon-settings-daemon — Regression Matrix
 - [SIGMAOS-CINNAMON-SETTINGS-DAEMON_Wiki](SIGMAOS-CINNAMON-SETTINGS-DAEMON_Wiki.md) — SigmaOS-SigmaOS-cinnamon-settings-daemon Component Wiki
 
